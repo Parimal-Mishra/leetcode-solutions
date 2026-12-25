@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0989-add-to-array-form-of-integer](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0989-add-to-array-form-of-integer) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Parimal-Mishra/leetcode-solutions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
